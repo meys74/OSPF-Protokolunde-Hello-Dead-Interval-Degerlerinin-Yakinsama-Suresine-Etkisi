@@ -4,7 +4,7 @@
 Hello/Dead interval değerleri, bir bağlantı kesildiğinde OSPF yakınsama süresini nasıl etkiler?
 
 ## Ortam
-- Cisco Packet Tracer (sürüm: ......), Realtime modu
+- Cisco Packet Tracer (sürüm: 9.0.1.0858), Realtime modu
 - 4 x Cisco 2911 router, 1 x 2960 switch, 2 x PC
 
 ## Topoloji
